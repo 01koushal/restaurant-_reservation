@@ -79,7 +79,7 @@ Create `backend/.env`:
 ```env
 PORT=5000
 NODE_ENV=development
-MONGO_URI=mongodb+srv://analytics_user:8WoSwPiPhIWBDHYw@cluster0.iqygdcs.mongodb.net/?appName=Cluster0
+MONGO_URI=
 JWT_SECRET=restaurant_reservation_assignment_dev_secret_change_in_render
 JWT_EXPIRES_IN=7d
 CLIENT_ORIGIN=http://localhost:5173
